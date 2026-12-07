@@ -43,8 +43,17 @@ Rscript herramienta_E3.R ../base_E3 21534458-4 salida
 
 ## Dónde poner los datos
 
-`<carpeta_datos>` es la carpeta con los archivos de la base (por ejemplo, `base_E3.zip`
-descomprimido). Debe contener:
+`<carpeta_datos>` es la carpeta con los archivos de la base. Para usar el comando tal como está
+escrito arriba, descomprima `base_E3.zip` en una carpeta llamada `base_E3` **al lado** de la carpeta
+del repositorio:
+
+```
+alguna_carpeta/
+├── base_E3/                 <- base_E3.zip descomprimido (los 13 archivos)
+└── herramienta-riesgo-E3/   <- este repositorio (aquí se ejecuta el comando)
+```
+
+Si los datos están en otro lugar, cambie solo el primer argumento por esa ruta. La carpeta debe contener:
 
 ```
 maestro_emisores.csv   precios_SCL.csv   precios_NYC.csv   tipo_cambio.csv
