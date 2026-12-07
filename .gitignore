@@ -1,0 +1,17 @@
+salida/
+*.zip
+base_E3/
+*.RData
+.Rhistory
+.DS_Store
+# no se suben los datos del curso
+precios_*.csv
+maestro_emisores.csv
+carteras_*.csv
+.Rhistory
+.Rproj.user/
+# entregables de Webcursos (no son parte del repositorio)
+codigo_E3.zip
+memo_E3.pdf
+entrega_E3.txt
+resultados_E3.csv
